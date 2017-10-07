@@ -1,4 +1,4 @@
-In Hero Grinder, you will train heroes to fight enemies, following an in-game schedule. By choosing training options, you will improve hero stats and get skill points to be spent on hero skills in a skill tree. Battle is planned to be passive for now, but may include some active skills with a limited number of uses.
+In Hero Grinder, you will train heroes to fight enemies, following an in-game schedule. By choosing training options, you will improve hero stats and get skill points to be spent on hero skills in a skill tree. Battle will consist of picking one strategy each turn that will activate skills associated with it.
 
 The heroes' main quest is to rescue people from an evil tower filled with enemies that only appears three times per in-game year, while also trying to reach a higher floor each time. There will also be side quests where you battle enemies. Rewards can be used to upgrade your training facilities.
 
